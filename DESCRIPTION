@@ -1,0 +1,29 @@
+Package: neplanner
+Title: Plan Genetic Monitoring Designs for Effective Population Size
+Version: 0.0.0.9007
+Authors@R:
+    person("Louis", "Lax-Roseman", email = "louislr.neplanner@gmail.com",
+           role = c("aut", "cre"))
+Description: Tools to plan genetic monitoring before samples are collected.
+    For a stated species and sampling design, it estimates the power to
+    detect a decline in effective population size (Ne), the probability of
+    classifying Ne correctly against thresholds such as 500, and where extra
+    sampling effort pays most, using published approximations and
+    simulation. Under development: so far the analytic screen
+    (linkage-disequilibrium and temporal methods), a single-sample
+    linkage-disequilibrium estimator and a forward Wright-Fisher
+    simulator for unlinked loci are implemented.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    Rcpp,
+    stats
+LinkingTo:
+    Rcpp
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/neplanner/neplanner
+BugReports: https://github.com/neplanner/neplanner/issues
+RoxygenNote: 7.3.1

@@ -1,0 +1,14 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*.rds
+*.Rcheck/
+*.tar.gz
+.DS_Store
+
+# Compiled code built in place by pkgload or R CMD INSTALL
+src/*.o
+src/*.so
+src/*.dll

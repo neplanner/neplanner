@@ -1,0 +1,29 @@
+# This file tells GitHub ("Cite this repository") and reference managers how
+# to cite neplanner. There is no DOI yet: one is added at the first release.
+cff-version: 1.2.0
+message: >-
+  If you use neplanner, please cite it as below and say which version you
+  used. This is a development version, not a release.
+type: software
+title: "neplanner: Plan Genetic Monitoring Designs for Effective Population Size"
+version: "0.0.0.9007"
+authors:
+  - family-names: "Lax-Roseman"
+    given-names: "Louis"
+    affiliation: "University of British Columbia"
+repository-code: "https://github.com/neplanner/neplanner"
+url: "https://github.com/neplanner/neplanner"
+license: GPL-3.0-or-later
+abstract: >-
+  An R package for planning genetic monitoring before samples are collected.
+  For a stated species and sampling design, it estimates the power to detect
+  a decline in effective population size (Ne) and the probability of
+  classifying Ne correctly against thresholds such as 500, using published
+  approximations and simulation. Under development.
+keywords:
+  - effective population size
+  - genetic monitoring
+  - conservation genetics
+  - linkage disequilibrium
+  - power analysis
+  - R
