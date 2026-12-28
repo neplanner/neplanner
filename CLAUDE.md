@@ -20,7 +20,7 @@ Everything written here is public and stays public: code, comments, commit messa
   - the names of people who have not agreed to be named;
   - private paths, cluster account names, or the names of private repositories and their branches;
   - links to an AI assistant's sessions or chats, which point to private conversations. That includes a `Claude-Session:` line that an assistant adds to commit messages and pull requests by default: leave it out;
-  - email addresses other than the maintainer's in `DESCRIPTION`;
+  - email addresses other than the maintainer's in `DESCRIPTION` and those that git records as a commit's author and committer;
   - passwords, tokens or other credentials.
 - **Planning documents and study scripts are kept outside this repository.** Do not copy them here or quote from them.
 - **If you are unsure whether something may be public,** leave it out and ask the maintainer.
@@ -28,6 +28,8 @@ Everything written here is public and stays public: code, comments, commit messa
 ## How we work
 
 - **Changes go through pull requests.** Never push to `main`.
+- **An assistant asks the maintainer before each push to `neplanner/neplanner`,** and first shows the branch name and each commit's author, committer and message. It pushes only after the maintainer has seen them and said yes to that push.
+- **Commits that an assistant makes for the maintainer carry the maintainer's name and GitHub no-reply address, as author and as committer.** The address ends in `users.noreply.github.com`. Take it from an earlier commit of the maintainer in this repository that has such an address, or ask the maintainer. Never guess it, and never write it into a file.
 - **Never use git to discard or rewrite anything:** no `reset --hard`, `restore`, `clean`, `stash` or history rewriting.
 - **Expected values are fixed before a check runs.** A miss is reported, not tuned away.
 - **Package code is changed in place,** in `R/`, `src/` and `tests/`, through pull requests.
@@ -41,7 +43,7 @@ Everything written here is public and stays public: code, comments, commit messa
   - adding a dependency;
   - changing what an exported function returns, or its defaults.
 - **Report results plainly:** what was tested, the number with its interval, whether it supports the prediction, and the caveats.
-- **Say when an AI assistant wrote a change,** in the commit message or the pull request, without a link to the assistant's session.
+- **Say in words when an AI assistant wrote a change,** in the commit message or the pull request. Add no `Co-Authored-By` line for an assistant, and no link to the assistant's session.
 - **Canadian spelling.**
 
 ## Package rules
